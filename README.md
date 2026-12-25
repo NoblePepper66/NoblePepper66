@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good evening, I'm NoblePepper66
 
-<!--
-**NoblePepper66/NoblePepper66** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer · Italian native, Turkish speaker
 
-Here are some ideas to get you started:
+Hey all! I'm a data scientist who enjoys history. Rust & WebAssembly tinkerer. 🧪 🐛
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** Go, Dart, SQL & PostgreSQL, Go & Docker, Python & SQL, Zig, Python & Flask
+
+**Right now:** Learning PHP and Rust; Exploring web performance; Building a static site generator.
+
+**On my radar:** databases, debugging and developer tooling
+
+**Quick intro:** DevOps engineer · Python, Go & Rust.
+
+That's all for now — have a great day.
